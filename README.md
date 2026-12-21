@@ -8,4 +8,5 @@ Entry for the make.fun bounty
 [![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/brianwang1226/fridge-dating-profile/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 
 Run with `node main.ts`. It writes one line to `/output/entry.txt`:
-the dating profile the fridge would write, based on what is inside it.
+the dating profile the fridge would write, based on what is inside it:
+four mustards, one brave yogurt, and a tenant from March.
